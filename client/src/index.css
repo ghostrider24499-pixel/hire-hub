@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+body.light-theme {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+body.light-theme .dashboard {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0, #f1f5f9);
+  color: #111827;
+}
+
+body.light-theme .navbar {
+  background: rgba(255,255,255,0.9);
+  color: #111827;
+}
+
+body.light-theme .section-heading h2,
+body.light-theme .section-title {
+  color: #111827;
+}
+
+body.light-theme .section-heading p {
+  color: #475569;
+}
+
+body.light-theme .stat-card,
+body.light-theme .company-view-card,
+body.light-theme .analytics-card {
+  background: rgba(255,255,255,0.95);
+  color: #111827;
+}
+
+body.light-theme .hero {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: white;
+}
+
+body.light-theme .nav-info span {
+  color: #111827;
+}
+
+body.light-theme .nav-info span:first-child {
+  background: #e0f2fe;
+  color: #0f172a;
+  border: 1px solid #bae6fd;
+}
+
+body.light-theme .nav-info span:nth-child(2) {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+body.light-theme .nav-info button {
+  background: #f1f5f9;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+}
+
+body.light-theme .nav-info button:hover {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: white;
+}
+
+body.light-theme .notification-btn {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+  color: white;
+}
+
+body.light-theme .logo {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* LIGHT THEME FULL FIX */
+
+body.light-theme,
+body.light-theme .dashboard {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0, #f1f5f9);
+  color: #111827;
+}
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4,
+body.light-theme p,
+body.light-theme label,
+body.light-theme span {
+  color: #111827;
+}
+
+body.light-theme .hero h1,
+body.light-theme .hero p {
+  color: white;
+}
+
+body.light-theme .profile-card-premium,
+body.light-theme .company-view-card,
+body.light-theme .analytics-card,
+body.light-theme .stat-card {
+  background: rgba(255, 255, 255, 0.96);
+  color: #111827;
+}
+
+body.light-theme .profile-info-box {
+  background: #f1f5f9;
+}
+
+body.light-theme .profile-info-box p,
+body.light-theme .profile-bio,
+body.light-theme .company-view-card p {
+  color: #334155;
+}
+
+body.light-theme .profile-role {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+body.light-theme .notification-dropdown {
+  background: white;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+}
+
+body.light-theme .notification-item {
+  background: #f1f5f9;
+  color: #111827;
+}
+
+body.light-theme .job-form,
+body.light-theme .premium-job-form,
+body.light-theme .premium-job-card,
+body.light-theme .application-card-premium,
+body.light-theme .applicant-card,
+body.light-theme .job-card {
+  background: white;
+  color: #111827;
+}
+
+body.light-theme input,
+body.light-theme textarea,
+body.light-theme select {
+  background: #f8fafc;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+}
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder {
+  color: #64748b;
+}
+
+body.light-theme .section-heading h2,
+body.light-theme .section-title {
+  color: #111827;
+}
+
+body.light-theme .section-heading p {
+  color: #475569;
+}
+
+body.light-theme .skill-tags span,
+body.light-theme .profile-skills span {
+  background: #dbeafe;
+  color: #1d4ed8;
+}

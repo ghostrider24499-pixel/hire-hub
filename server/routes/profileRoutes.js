@@ -1,0 +1,35 @@
+const express = require("express");
+
+const {
+    getProfile,
+    updateProfile
+} = require("../controllers/profileController");
+
+const {
+    protect
+} = require("../middleware/authMiddleware");
+
+const upload = require("../middleware/uploadMiddleware");
+
+const router = express.Router();
+
+router.get("/", protect, getProfile);
+
+router.put(
+    "/",
+    protect,
+    upload.fields([
+        { name: "resume", maxCount: 1 },
+        { name: "avatar", maxCount: 1 }
+    ]),
+    updateProfile
+);
+
+router.put(
+    "/company",
+    protect,
+    upload.single("companyLogo"),
+    updateProfile
+);
+
+module.exports = router;
